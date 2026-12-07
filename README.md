@@ -186,15 +186,6 @@ pip install ipykernel openpyxl pandas ruff tabulate
 
 ---
 
-## 📝 Notes & Limitations
-
-- **Static pricing:** `unit_cost` is fixed per `part_id` — no OEM price escalation, rotable exchange, overhaul fees, or AOG expediting penalties are modelled.
-- **Synthetic data:** demand and inventory are simulated; findings are illustrative of the *methodology*, not of a real airline's MRO economics.
-- **Currency:** figures are presented in **Naira (₦)** to match the analysis workbook; adjust the multiplier band if you need a different denomination.
-- **No seasonality adjustment:** turnover uses raw 12‑month scaling; a fuller treatment would apply STL/Prophet decomposition before computing CV.
-
----
-
 ## 📚 Data Attribution
 
 This project uses third‑party data licensed under **CC BY 4.0**.
